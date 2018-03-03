@@ -1,17 +1,19 @@
-### Todo:
-- [ ] Add chrome screenshots
-
-***
 Follow these steps to report detailed debugging information.
 
 ## Chrome
 
-1. Go to `chrome://extensions`
-2. Click background page
-3. Click the console tab
-4. Open Authenticator again
-5. Open an issue [here](https://github.com/Authenticator-Extension/Authenticator/issues/new) and copy and paste everything in the console window into the issue description
-(add screenshots)
+1. Open Authenticator
+2. Right click Authenticator and click "Inspect"
+
+![step2](https://raw.githubusercontent.com/wiki/Authenticator-Extension/Authenticator/debugging-screenshots/chrome/step2.PNG)
+
+3. Go to the "Console" tab
+
+![step5](https://raw.githubusercontent.com/wiki/Authenticator-Extension/Authenticator/debugging-screenshots/chrome/step3.PNG)
+
+4. Copy and paste any messages into the issue description
+
+![step4](https://raw.githubusercontent.com/wiki/Authenticator-Extension/Authenticator/debugging-screenshots/chrome/step4.PNG)
 
 ## Firefox
 
