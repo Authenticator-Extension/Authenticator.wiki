@@ -1,3 +1,7 @@
+## Code missing issue for 5.0.4
+
+If your code is missing after upgrade to 5.0.4, please follow these steps to get back your code: https://github.com/Authenticator-Extension/Authenticator/issues/63
+
 ## **REINSTALLING THE EXTENSION WILL CLEAR YOUR DATA. NEVER REINSTALL THE EXTENSION TO FIX ANY ISSUES**
 
 - If you have a text backup, but don't know how to import it [read this](https://github.com/Authenticator-Extension/Authenticator/wiki/Old-Backups)
