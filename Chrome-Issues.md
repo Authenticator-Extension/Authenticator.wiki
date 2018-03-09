@@ -5,6 +5,6 @@
 - Want to help translate or have an issue with translation? [Go here](https://crowdin.com/project/authenticator-firefox)
 - Have a bug or feature request? [Use this form](https://github.com/Authenticator-Extension/Authenticator/issues/new)
 
-### Code missing issue for 5.0.4
+### Codes missing after updating to 5.0.4
 
 If your code is missing after updating to 5.0.4, please follow [these steps](https://github.com/Authenticator-Extension/Authenticator/issues/64#issuecomment-370291688)
