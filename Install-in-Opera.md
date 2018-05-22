@@ -1,0 +1,1 @@
+Opera officially provides an extension called [Install Chrome Extensions](https://addons.opera.com/en/extensions/details/install-chrome-extensions/), and then you can install Authenticator from [Chrome Web Store](https://chrome.google.com/webstore/detail/authenticator/bhghoamapcdpbohphigoooaddinpkbai).
