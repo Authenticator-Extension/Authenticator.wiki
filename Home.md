@@ -1,1 +1,1 @@
-Welcome to the Authenticator wiki!
+Start at [[Chrome Issues]] or [[Firefox Issues]] if you don't know what you are looking for.
