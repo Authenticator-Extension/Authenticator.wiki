@@ -1,6 +1,7 @@
 ### Known Issues
 
 - The "Download Backup" button does not work due to a bug in Edge. You can see the bug's status in Microsoft's bug tracker [here](https://developer.microsoft.com/en-us/microsoft-edge/platform/issues/14603958/).
+- All extension pages open in new windows due to a but in Edge.  You can see the bug's status in Microsoft's bug tracker [here](https://developer.microsoft.com/en-us/microsoft-edge/platform/issues/18438862/)
 
 ### Edge
 
