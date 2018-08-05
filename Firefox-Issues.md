@@ -1,3 +1,7 @@
+### Known Issues
+
+- There will be a change to the storage API, this may cause problems with Authenticator. Read more [here](https://blog.mozilla.org/addons/2018/08/03/new-backend-for-storage-local-api/)
+
 ### Firefox
 
 - If you have a text backup, but don't know how to import it read [[Old Backups]]
