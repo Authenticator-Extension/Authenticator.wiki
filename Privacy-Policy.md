@@ -4,7 +4,7 @@ Authenticator may collect your account name, secret key, account issuer, and oth
 
 ### Storage
 
-Authenticator relies on built-in storage services provided by your browser. These services are governed by their own policies; we claim no responsibility over you data when you use Authenticator. You can find more information at the policies here: [Firefox](https://www.mozilla.org/en-US/privacy/firefox/#sync), [Chrome](https://www.google.com/chrome/privacy/#signed-in), and [Edge](https://privacy.microsoft.com/en-us/privacystatement#mainwebbrowsersmodule). Technical documentation on how we store your data is available [here](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/storage/sync). You can download a copy of your data by going to `Export / Import` => `Download Backup File`.
+Authenticator relies on built-in storage services provided by your browser. These services are governed by their own policies; we claim no responsibility over your data when you use Authenticator. You can find more information at the policies here: [Firefox](https://www.mozilla.org/en-US/privacy/firefox/#sync), [Chrome](https://www.google.com/chrome/privacy/#signed-in), and [Edge](https://privacy.microsoft.com/en-us/privacystatement#mainwebbrowsersmodule). Technical documentation on how we store your data is available [here](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/storage/sync). You can download a copy of your data by going to `Export / Import` => `Download Backup File`.
 
 ### Dropbox
 
