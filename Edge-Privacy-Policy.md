@@ -1,6 +1,7 @@
-- **This document only applies to the Edge version of Authenticator.**
-- This document is a draft.
-***
+### This document only applies to the Edge version of Authenticator.
+
+---
+
 ### Summary
 
 - Your data stays on your device
