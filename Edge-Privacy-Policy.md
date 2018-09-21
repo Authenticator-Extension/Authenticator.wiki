@@ -9,7 +9,7 @@
 - We don't ever see or have control over your data
 - We don't transmit your data to any third parties
 
-### Data Collection and Use
+### Data Storage and Use
 
 Authenticator may store your account name, secret key, account issuer, and other necessary information for the sole purpose of generating and displaying two factor authentication codes. Authenticator relies on built-in storage services provided by Edge. We claim no responsibility over your data when you use Authenticator. Technical documentation on how we store your data is available [here](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/storage/local). Your data stays on your device and is not transmitted to us nor any third parties.
 
