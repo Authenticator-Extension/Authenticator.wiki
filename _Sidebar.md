@@ -1,4 +1,4 @@
-# Browser Pages
+### Browser Pages
 
 [[ Chrome Issues ]]
 
@@ -6,7 +6,7 @@
 
 [[ Edge Issues ]]
 
-# Additional Info
+### Additional Info
 
 [[ Account Types ]]
 
