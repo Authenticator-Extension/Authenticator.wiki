@@ -1,15 +1,15 @@
-### Browser Pages
+## Browser Pages
 
-[[ Chrome Issues ]]
+#### [[ Chrome Issues ]]
 
-[[ Firefox Issues ]]
+#### [[ Firefox Issues ]]
 
-[[ Edge Issues ]]
+#### [[ Edge Issues ]]
 
-### Additional Info
+## Additional Info
 
-[[ Account Types ]]
+#### [[ Account Types ]]
 
-[[ Install in Opera ]]
+#### [[ Install in Opera ]]
 
-[[ Getting Debugging Information ]]
+#### [[ Getting Debugging Information ]]
