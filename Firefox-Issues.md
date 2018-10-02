@@ -1,3 +1,5 @@
+## Reinstalling Authenticator with your storage location set to 'local' will cause data loss.
+
 ### Known Issues
 
 - There will be a change to the storage API, this may cause problems with Authenticator. Read more [here](https://blog.mozilla.org/addons/2018/08/03/new-backend-for-storage-local-api/)
