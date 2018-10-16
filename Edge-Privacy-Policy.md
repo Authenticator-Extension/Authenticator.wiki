@@ -7,7 +7,7 @@
 - Your data stays on your device
 - You are responsible for your data
 - We don't ever see or have control over your data
-- We don't transmit your data to any third parties
+- Authenticator does not transmit your data to any third parties
 
 ### Data Storage and Use
 
