@@ -4,4 +4,8 @@ Backups are just text files with one otpauth URI per line. Documentation on otpa
 Example data
 ```
 
+Tips:
+
+- Remember that the issuer and account name can not contain a colon (`:` or `%3A`) 
+
 If your application can import and export backups in this format please [raise an issue](https://github.com/Authenticator-Extension/Authenticator/issues/new) so we can put you on [the list](https://github.com/Authenticator-Extension/Authenticator/wiki/Standard-OTP-Backup-Format).
