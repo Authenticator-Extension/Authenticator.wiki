@@ -1,4 +1,4 @@
-Some 2FA applications support interoperable backups. In other words, when you make a backup with an application on this list, you can use that backup with any other application on this list.
+Some 2FA applications support interoperable backups. In other words, if you make a backup with an application on this list, you can use that backup with any other application on this list.
 
 Supported:
 
