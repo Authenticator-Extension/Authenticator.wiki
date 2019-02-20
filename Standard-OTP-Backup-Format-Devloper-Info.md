@@ -10,6 +10,6 @@ otpauth://totp/Account%20with%20Period:example.com?secret=LJL6765YQRQQ533ACSI6YU
 
 Tips:
 
-- Remember that the issuer and account name can not contain a colon (`:` or `%3A`) 
+- Remember that the issuer and account name cannot contain a colon (`:` or `%3A`) 
 
 If your application can import and export backups in this format please [raise an issue](https://github.com/Authenticator-Extension/Authenticator/issues/new) so we can put you on [the list](https://github.com/Authenticator-Extension/Authenticator/wiki/Standard-OTP-Backup-Format).
