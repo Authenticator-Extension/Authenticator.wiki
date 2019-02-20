@@ -1,10 +1,7 @@
-User explanation of standard backup format
+Some 2FA applications support interoperable backups. In other words, when you make a backup in any application listed below, you can also take that backup and import it into another on this list without any problems.
 
----
-
-Applications that support formatnamehere:
 - [Authenticator Extension](https://authenticator.cc)
-- [FreeOTP+](https://play.google.com/store/apps/details?id=org.liberty.android.freeotpplus)
----
+- [FreeOTP+](https://github.com/helloworld1/FreeOTPPlus)
+- [Gnome Authenticator](https://gitlab.gnome.org/World/Authenticator)
 
-Add your application
+[Developer information]()
