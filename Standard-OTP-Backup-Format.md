@@ -2,9 +2,12 @@ Some 2FA applications support interoperable backups. In other words, if you make
 
 Supported:
 
+| Application | Version | Notes |
+| ----------- | ------- | ----- |
+| [Authenticator Extension](https://authenticator.cc) | v5.3.0 | Encrypted backups not supported |
+
 Planned Support:
 
-- [Authenticator Extension](https://authenticator.cc)
 - [Gnome Authenticator](https://gitlab.gnome.org/World/Authenticator)
 
 [Developer information](https://github.com/Authenticator-Extension/Authenticator/wiki/Standard-OTP-Backup-Format-Devloper-Info)
