@@ -1,0 +1,1 @@
+Content moved to https://authenticator.cc/docs/en/
